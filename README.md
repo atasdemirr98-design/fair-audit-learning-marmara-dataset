@@ -20,8 +20,8 @@ The report presents the audit methodology, dataset inspection, findings, and ass
 ## Results at a Glance
 
 - **Total findings:** 24
-- **Not met:** 7
-- **Partially met:** 17
+- **Not met:** 9
+- **Partially met:** 15
 - **Met:** 0
 
 ### Findings by Severity
