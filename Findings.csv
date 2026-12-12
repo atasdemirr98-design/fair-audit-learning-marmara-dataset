@@ -1,0 +1,10 @@
+Layer, Theme, Geometry, Features (observed), Features (documented), Difference, CRS (observed in QGIS), Codes (observed), Codes (documented), Key fields (observed), Findings
+marmara_immd_iklim,Climate zones,Polygon,18,18,0,EPSG:3857,1–4,1–4,"OBJECTID, Name, iklim_ad, iklim_kateg",3
+marmara_fiziki,Landforms / physical geography,Polygon,53,53,0,EPSG:3857,1–4,1–4,"OBJECTID, Name, fizik_ad, fzk_katego",2
+marmara_elevation, Elevation classes, Polygon,57.294,8.000,49.294, EPSG:3857, not applicable,1–30 (classes), "OBJECTID, ID, GRIDCODE",3
+landuse_marmarabolimr,Land use,Polygon,926,not stated,n/a,EPSG:3857,1–4,1–5,"OBJECTID, Name, tur_isim, tur_catego / tur_katego",3
+imarmd_havza,Basins / watersheds,Polygon,9,9,0,EPSG:3857,1–3,1–3,"OBJECTID, Name, havza_ad, hvz_katego",2
+c260323_marmaravill_Dissolve, Village-level merged attributes, Polygon,4.021, not stated,n/a, EPSG:32635, not applicable, not applicable, "31 fields incl. Koy_Adi, il_kd, ilce_kd, nufus, hane, SUM_shp_ar",4
+bitkicog_top,Plant/soil categories,Polygon,347,347,0,EPSG:3857,1–7,1–8,"OBJECTID, Name, soil_n, soil_ca",2
+marmarabol_imarmd_bo, 'bo' category layer (meaning to be documented), Polygon,26,26,0, EPSG:3857,1–5 (category 2 absent),1–5, "OBJECTID, bo_isim, bo_categor",1
+marmara_village_boundingbox, Bounding box of the village layer, Polygon,1,1,0, EPSG:4326, not applicable, not applicable, "OBJECTID, id, ORIG_FID, xmin, ymin, xmax, ymax",2
