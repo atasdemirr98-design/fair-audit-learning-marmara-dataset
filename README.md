@@ -10,7 +10,7 @@ This project is a learning exercise and my first practical FAIR data audit. Its 
 
 You can access the full audit report here:
 
-[Download FAIR Data Audit Report (PDF)](docs/FAIR_DATA_AUDIT_MARMARA_DATASET.pdf)
+[View FAIR Data Audit Report (PDF)](./FAIR_DATA_AUDIT_MARMARA_DATASET.pdf)
 The report presents the audit methodology, layer inventory and profiling, documentation cross-check, assessment against selected FAIR sub-criteria, prioritization, and PostGIS remediation/validation for Version 2 (`fairdata_v2`).
 
 ## What Was Done
