@@ -1,6 +1,3 @@
-
-FAIR Audit Findings
-
 ID,Layer,Check area,Observation (QGIS),README,Codebook,Data dictionary,Assessment,FAIR PRINCIPLE,SEVERTY
 1,marmara_immd_iklim,Missing value/placeholder,"OBJECTID 8 contains the placeholder string 'UNKNOWN' in iklim_ad and a NULL in iklim_kateg.",Not documented,"States that about 1–2% of records are unmatched; in the original GIS layers, missing numeric values are stored as NULL because numeric fields cannot hold text.","States that non-matching spatial joins are recoded as NA in the CSV and NULL in the GeoPackage layers; the 'UNKNOWN' string itself is not mentioned.",Partially met,R (Sub-criterion R1),LOW
 2,marmara_immd_iklim,Empty field,The Name field is empty in all 18 records.,Not documented,Not documented,Not documented,Not met,R (Sub-criterion R1),LOW
