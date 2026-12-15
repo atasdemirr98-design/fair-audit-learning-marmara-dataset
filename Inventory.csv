@@ -8,3 +8,15 @@ c260323_marmaravill_Dissolve, Village-level merged attributes, Polygon,4.021, no
 bitkicog_top,Plant/soil categories,Polygon,347,347,0,EPSG:3857,1–7,1–8,"OBJECTID, Name, soil_n, soil_ca",2
 marmarabol_imarmd_bo, 'bo' category layer (meaning to be documented), Polygon,26,26,0, EPSG:3857,1–5 (category 2 absent),1–5, "OBJECTID, bo_isim, bo_categor",1
 marmara_village_boundingbox, Bounding box of the village layer, Polygon,1,1,0, EPSG:4326, not applicable, not applicable, "OBJECTID, id, ORIG_FID, xmin, ymin, xmax, ymax",2
+
+Laye Name (Fairdata_v2) 	Total Rows	SRID	Null Geoms	Invalid Geoms 	Non MultiPolygon
+climate_zones_v2	18	32635	0	0	0
+marmara_bitki_v2	347	32635	0	0	0
+marmara_boundingbox_v2	1	32635	0	0	0
+marmara_elevation_v2	57.294	32635	0	0	0
+marmara_fiziki_v2	53	32635	0	0	0
+marmara_havza_v2	9	32635	0	0	0
+marmara_landuse_v2	926	32635	0	0	0
+marmara_villageboundaries_dissolve_v2	4.021	32635	0	0	0
+marmara_villageboundaries_marmarabol_marmd_bo_v2	26	32635	0	0	0
+Total	62.695		0	0	0
