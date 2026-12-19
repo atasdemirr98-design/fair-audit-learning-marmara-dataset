@@ -55,12 +55,7 @@ In Version 1.0, layers appeared across mixed Coordinate Reference Systems (`EPSG
 
 ## Scope and Transparency
 
-This is an independent, unofficial audit. Data inspection, findings, interpretations, and assessments are my own, based on the QGIS layers, README, codebook, and data dictionary.
-
-AI tools were used only to assist with English phrasing and layout templates; data inspection and FAIR evaluations were carried out independently.
-
-Additional repository documentation files—such as `METHODS`, `QUALITY`, `CHANGELOG`, and `CITATION`—were not systematically reviewed in this initial pass. Accordingly, this should be read as a preliminary learning exercise that I plan to expand over time.
-
+This is a first FAIR audit. The data inspection, findings, and judgements are my own, based on the QGIS layers, README, codebook, and data dictionary. I used AI tools for English phrasing and layout templates, and collaborated with AI tools to develop, review, and troubleshoot the SQL queries and understand the steps involved in their execution. The audit does not cover all documentation files in the repository and is intended as a learning exercise that I plan to extend.
 ## Source Dataset
 
 Altınkaya Genel, Ö. (2026). *Village Survey and Boundary Dataset for the Marmara Region, Türkiye (1967–1973 Provincial Annuals; 1980 Soviet Military Maps)* (Version 1.0) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.18416346>
